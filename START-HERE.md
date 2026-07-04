@@ -68,3 +68,5 @@ Paste this to Claude:
 You now have a running AI workspace connected to your real tools, with an instruction file that describes you and a clean folder structure. That's the foundation the whole system is built on.
 
 **Next:** open [playbook.md](./playbook.md) and start **Tier 1 — Memory & habits**. That's where Claude starts remembering your corrections, logging your days, and running its first automation for you. Don't rush ahead — live with each tier for a few days before adding the next.
+
+Further on, the repo also includes an **orchestration layer** — a "President" that coordinates a team of specialized "VP" roles into one morning briefing, plus a shared operating protocol and a set of hard rules (in the [skills/](./skills/) and [rules/](./rules/) folders). That's the payoff at **Tier 2**. Don't reach for it yet: get Tier 0 and Tier 1 solid and lived-in first, then build the executive team on top of a foundation you already trust.

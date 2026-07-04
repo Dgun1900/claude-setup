@@ -1,28 +1,69 @@
-# Starter Skills
+# Skills
 
-A **skill** is a small instruction set that Claude can trigger by name. Think of it as teaching Claude one specific job — "log my day," "clean up these meeting notes," "build me a new skill" — so you don't have to explain it every time.
+A **skill** is a small instruction set that Claude can trigger by name. Think of it as teaching Claude one specific job — "log my day," "clean up these meeting notes," "run my morning briefing" — so you don't have to explain it every time.
 
-This folder holds five ready-made starter skills the playbook references. They are generic templates: clean, with no personal or company details. Install the ones you want, then customize them to fit how you work.
+This folder holds ready-made skills the playbook references. They are generic templates: clean, with no personal or company details. They come in two tiers. **Build them in order** — the ones lower down depend on the ones above.
 
-## The five starter skills
+---
 
-| Skill | What it does |
+## Tier 1 — Utility skills (build these first)
+
+The everyday workhorses. Start with **skill-creator**; you'll use it to build and edit everything else.
+
+| Skill | Purpose |
 |---|---|
-| **[skill-creator](./skill-creator/SKILL.md)** | Builds and edits all your other skills. Install this one first — you'll use it to make everything else. |
+| **[skill-creator](./skill-creator/SKILL.md)** | Builds and edits all your other skills. Install this one first. |
 | **[daily-log](./daily-log/SKILL.md)** | Keeps a running journal of what happened each day. |
 | **[meeting-notes](./meeting-notes/SKILL.md)** | Turns rough notes or a transcript into clean notes, pulls out action items, and files them. |
 | **[schedule](./schedule/SKILL.md)** | Helps you set up tasks that run automatically on a clock, in plain English. |
 | **[vault-index](./vault-index/SKILL.md)** | Keeps each folder's index up to date so your system's "table of contents" never goes stale. |
 
+---
+
+## Tier 2 — Orchestration (the executive team)
+
+Once the utilities are working and you've lived with them for a week or two, stand up the executive team: a **President** that coordinates specialized **VP** roles into one consolidated briefing. Build them in the order below — the President needs at least one VP and the operating protocol to exist first, and every VP leans on the VP of AI.
+
+| Skill | Purpose |
+|---|---|
+| **[lessons-loop](./lessons-loop/SKILL.md)** | The self-improvement loop: captures every correction to `Task Board/lessons.md` the instant it happens, and reads it at session start. Set this up early. |
+| **[vp-ai](./vp-ai/SKILL.md)** | The dispatcher. Routes tasks, researches automation opportunities, maintains the skill library, reviews schedules for cost. Build this VP first. |
+| **[vp-inbox-intelligence](./vp-inbox-intelligence/SKILL.md)** | Turns inbound email into tasks and a daily triage summary. Reads a pre-staged digest file — never live-fetches, never sends. |
+| **[vp-strategy](./vp-strategy/SKILL.md)** | Monitors your market, competitors, regulation, and macro conditions; produces a standing intelligence brief. |
+| **[vp-operations](./vp-operations/SKILL.md)** | Watches the health of your own system: are scheduled tasks firing, feeds fresh, dashboards current. |
+| **[president](./president/SKILL.md)** | Orchestrates the VPs. Briefing mode runs each VP and writes one consolidated brief; task mode ("President, do X") routes a directive to the right VP(s). Build this last. |
+
+### Two supporting pieces the executive team reads
+
+The Tier 2 skills depend on two files that are **not** skills but live alongside them in the repo:
+
+- **The VP Operating Protocol** — [`VP-OPERATING-PROTOCOL.md`](../VP-OPERATING-PROTOCOL.md) at the repo root. This is the shared rulebook every VP and the President reads first: brief format, when to escalate vs. act, response length, what "done" means. Copy it into your workspace at `Processes/VP Operating Protocol.md`.
+- **The hard-stop rules** — the [`rules/`](../rules/) folder at the repo root. These non-negotiable rules override default behavior. **Copy them into a hidden `.claude/rules/` folder in your own workspace** — that's where Claude reads them automatically. See [rules/README.md](../rules/README.md) for the list and how they attach.
+
+---
+
+## Recommended build order
+
+```
+Tier 1:  skill-creator → daily-log → meeting-notes → schedule → vault-index
+   │
+Tier 2:  lessons-loop → VP Operating Protocol + rules → vp-ai → vp-inbox-intelligence
+         → vp-strategy → vp-operations → president
+```
+
+Hard dependencies to respect: **skill-creator** before any other skill; the **operating protocol and at least one VP** before the President; a **pre-staged email digest** (a scheduled task) before relying on the Inbox VP. Don't build a VP for a domain you don't actually work in yet — build to real need.
+
+---
+
 ## How to install a skill in Claude
 
-You have two easy options. Both work — pick whichever feels simpler.
+Two easy options. Both work — pick whichever feels simpler.
 
 ### Option A — Let Claude install it (easiest)
 
 1. Open a Cowork chat with your workspace folder connected.
-2. Save the skill's folder (for example, the `skill-creator` folder) into your workspace's `Skills/` folder.
-3. Ask Claude: *"Install the skill in my Skills/skill-creator folder."*
+2. Save the skill's folder (for example, the `president` folder) into your workspace's `Skills/` folder.
+3. Ask Claude: *"Install the skill in my Skills/president folder."*
 4. Claude walks you through it.
 
 ### Option B — Use the Customize menu
@@ -33,8 +74,10 @@ You have two easy options. Both work — pick whichever feels simpler.
 
 ### After installing
 
-Test it by typing one of its **trigger phrases** (listed at the top of each skill's file). For example, `log this` should fire the daily-log skill. If it responds the way the skill describes, you're set.
+Test it by typing one of its **trigger phrases** (listed at the top of each skill's file). For example, "good morning" should fire the President in briefing mode. If it responds the way the skill describes, you're set.
+
+---
 
 ## A tip on customizing
 
-These templates use generic folder names like `Daily Notes/` and `Meetings/`, which match the folder skeleton the playbook has you build. If you name your folders differently, just tell Claude to update the skill to match. The easiest way to edit any skill is to ask **skill-creator** to do it for you.
+These templates use generic folder names like `Daily Notes/` and `Task Board/`, which match the folder skeleton the playbook has you build, and refer to your tools generically ("your task manager," "your connected email," "your CRM"). If you name things differently, just tell Claude to update the skill to match — the easiest way to edit any skill is to ask **skill-creator** to do it for you.

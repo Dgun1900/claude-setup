@@ -22,6 +22,15 @@ You will never write a line of code. You tell Claude what you want in ordinary s
 
 Take it slowly. The guide is built in "tiers" — you set up a solid foundation first, live with it for a few days, then add more only when you're ready. You can stop at any tier and still have something genuinely useful.
 
+## What's in the box
+
+The repo now includes the full system, not just the basics:
+
+- **Tier 1 utility skills** — the everyday workhorses (build a skill, log your day, clean up meeting notes, schedule tasks, keep your indexes fresh).
+- **The Tier 2 orchestration layer** — a **President** that coordinates specialized **VP** roles (AI/dispatcher, Inbox Intelligence, Strategy, IT/Operations) into one consolidated morning briefing, plus a shared **VP Operating Protocol** and a set of non-negotiable **rules**.
+
+Start at the bottom. Even though the executive team is included, beginners should stand up **Tier 0 and Tier 1 first** and live with them before building the President and the VPs. The orchestration layer only pays off once the foundation underneath it is trustworthy.
+
 ## This guide stays current
 
 Claude's app changes often. This guide is checked and refreshed on a regular schedule, so what you read here should match what's on your screen. If a menu name or step ever looks different, trust your screen and check the "Changelog" at the bottom of the playbook for the latest updates.
