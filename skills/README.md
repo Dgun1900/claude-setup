@@ -31,6 +31,8 @@ Once the utilities are working and you've lived with them for a week or two, sta
 | **[vp-inbox-intelligence](./vp-inbox-intelligence/SKILL.md)** | Turns inbound email into tasks and a daily triage summary. Reads a pre-staged digest file — never live-fetches, never sends. |
 | **[vp-strategy](./vp-strategy/SKILL.md)** | Monitors your market, competitors, regulation, and macro conditions; produces a standing intelligence brief. |
 | **[vp-operations](./vp-operations/SKILL.md)** | Watches the health of your own system: are scheduled tasks firing, feeds fresh, dashboards current. |
+| **[vp-it](./vp-it/SKILL.md)** | The technical owner: watches scheduled jobs, data feeds, dashboards, and integrations, tracks build progress, and owns incident response through to a verified fix. Goes deeper than Operations; reads code and systems read-only. |
+| **[vp-data-security](./vp-data-security/SKILL.md)** | The standing owner of your security posture: permission-scope audits, secrets hygiene, a recurring security scan, and a risk screen on proposed changes before they go live. |
 | **[president](./president/SKILL.md)** | Orchestrates the VPs. Briefing mode runs each VP and writes one consolidated brief; task mode ("President, do X") routes a directive to the right VP(s). Build this last. |
 
 ### Two supporting pieces the executive team reads
@@ -39,6 +41,29 @@ The Tier 2 skills depend on two files that are **not** skills but live alongside
 
 - **The VP Operating Protocol** — [`VP-OPERATING-PROTOCOL.md`](../VP-OPERATING-PROTOCOL.md) at the repo root. This is the shared rulebook every VP and the President reads first: brief format, when to escalate vs. act, response length, what "done" means. Copy it into your workspace at `Processes/VP Operating Protocol.md`.
 - **The hard-stop rules** — the [`rules/`](../rules/) folder at the repo root. These non-negotiable rules override default behavior. **Copy them into a hidden `.claude/rules/` folder in your own workspace** — that's where Claude reads them automatically. See [rules/README.md](../rules/README.md) for the list and how they attach.
+
+---
+
+## Tier 3 — Maintenance and thinking tools
+
+Optional additions once Tiers 1 and 2 are running and you've lived with them for a while. Two groups: keep-it-healthy utilities that watch the system you've already built, and thinking tools you invoke by hand when you want them. None of these are dependencies for anything above — add the ones that match a real need, skip the rest.
+
+### Keep-it-healthy utilities
+
+| Skill | Purpose |
+|---|---|
+| **[skill-fleet-auditor](./skill-fleet-auditor/SKILL.md)** | A monthly, propose-only audit of your whole `Skills/` library. Catches drift — a renamed role still referenced in five skills, a dead file path, a retired ID still being flagged. Never edits a skill; it hands you a list. |
+| **[claude-md-audit](./claude-md-audit/SKILL.md)** | Audits your CLAUDE.md instruction files for bloat and cumulative overload, so adherence doesn't quietly degrade as the files grow. |
+| **[heartbeat-watchdog](./heartbeat-watchdog/SKILL.md)** | A once-a-day watchdog that catches a scheduled job which silently stopped running — the failure nothing else tells you about. |
+| **[vault-wiki-compiler](./vault-wiki-compiler/SKILL.md)** | Scans your notes for new facts, proposes where each belongs in a `knowledge/` base, and flags contradictions. Propose-only; you approve before anything files. |
+| **[publish-gate](./publish-gate/SKILL.md)** | A single pre-publish check for anything going public. Runs your own confidentiality list plus screens for over-promising and machine-sounding copy, and returns one PASS/FAIL. Reports only; never edits or publishes. |
+
+### Thinking tools
+
+| Skill | Purpose |
+|---|---|
+| **[honest-thinking-partner](./honest-thinking-partner/SKILL.md)** | A single candid voice that pressure-tests your reasoning — assumptions, blind spots, what you're avoiding — and ends with an honest verdict. Fire it with "poke holes" or "am I wrong". |
+| **[council](./council/SKILL.md)** | A six-advisor panel that debates a big question across three rounds (analysis, a Contrarian's pushback, revision) and delivers one synthesized recommendation. For weighty decisions, not quick lookups. |
 
 ---
 
