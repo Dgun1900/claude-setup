@@ -306,10 +306,11 @@ What you build:
 
 - **VP of Sales** — owns your pipeline: reads your CRM, tracks deals and stages, watches the funnel, flags stalled deals and renewals, drafts (never sends) follow-ups. Connect your CRM as a connector first.
 - **VP of Marketing** — owns content, website copy, SEO, and brand voice. Orchestrates the content sub-skills below.
+- **VP of Finance** — works as your CFO: watches cash, keeps a 13-week forecast, explains the monthly numbers, and works through big money decisions with the arithmetic shown. Never moves money.
 - **VP of Legal / Compliance** — reviews contracts, marketing copy, and any external content against your rules and relevant regulation. Functions as a careful first-pass reviewer, not a replacement for counsel.
 - **VP of IP** — keeps a register of inventions, brand names and trade secrets, watches their deadlines, and warns you before something unprotected goes public. Prepares work for your attorney; doesn't replace one.
 
-Click-by-click: install the starter versions, **[vp-sales-marketing](./skills/vp-sales-marketing/SKILL.md)** (both halves in one skill, which suits most small businesses), **[vp-legal](./skills/vp-legal/SKILL.md)** and **[vp-ip](./skills/vp-ip/SKILL.md)**. Each interviews you the first time to fit your business. Connect the underlying tool (CRM for Sales) and test each one alone. The President picks up whichever VPs you've installed.
+Click-by-click: install the starter versions, **[vp-sales-marketing](./skills/vp-sales-marketing/SKILL.md)** (both halves in one skill, which suits most small businesses), **[vp-finance](./skills/vp-finance/SKILL.md)**, **[vp-legal](./skills/vp-legal/SKILL.md)** and **[vp-ip](./skills/vp-ip/SKILL.md)**. Each interviews you the first time to fit your business. Connect the underlying tool (CRM for Sales, accounting software for Finance) and test each one alone. The President picks up whichever VPs you've installed.
 
 Verification: ask the Sales VP for a pipeline read against live CRM data; confirm numbers are pulled live, not estimated. Ask Legal to review a sample of marketing copy against your no-guarantees rule.
 
@@ -426,6 +427,7 @@ Verification (if attempted): confirm a skill edit made on one machine appears on
 | honest-thinking-partner | 2 | Single-voice reasoning stress test |
 | VP of Sales | 3 | CRM, pipeline, funnel, renewals (drafts only) |
 | VP of Marketing | 3 | Content, SEO, brand, website |
+| VP of Finance | 3 | CFO: cash, forecast, budget, money decisions |
 | VP of Legal / Compliance | 3 | Contract & content review vs rules/regulation |
 | VP of IP | 3 | Inventions, brands, trade secrets, deadlines |
 | content-workflow | 3 | Orchestrates the content pipeline |
@@ -503,7 +505,7 @@ Each entry records what changed, the date it was verified, and the source. Newes
 
 | Date verified | Change | Type | Source |
 |---|---|---|---|
-| 2026-12-29 | Added three optional VPs: vp-sales-marketing, vp-legal and vp-ip. The President and the VP Operating Protocol now list who owns what. | addition | Not applicable |
+| 2026-12-29 | Added four optional VPs: vp-sales-marketing, vp-finance, vp-legal and vp-ip. The President and the VP Operating Protocol now list who owns what. | addition | Not applicable |
 | 2026-12-29 | Added the voice-prompt skill, which builds the voice profile from Phase 3.1 and keeps it current. | addition | Not applicable |
 | 2026-12-29 | Scheduled tasks: replaced "run only while the computer is awake" with the current rule. Cloud tasks run on their own; a task that uses a local folder requires the computer. | fix | [Schedule recurring tasks](https://support.claude.com/en/articles/13854387-schedule-recurring-tasks-in-claude-cowork) |
 | 2026-12-29 | Installing skills: replaced the old menu steps with ZIP upload under Plugins or Customize, and added what an Enterprise owner has to turn on. | fix | [Use skills in Claude](https://support.claude.com/en/articles/12512180-use-skills-in-claude) |

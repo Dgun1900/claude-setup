@@ -116,10 +116,11 @@ VPs do not talk to each other directly. The **President** is the only coordinato
 | VP of IT (optional) | Builds, integrations, incidents through to a fix |
 | VP of Data Security (optional) | Permissions, passwords and keys, risky changes |
 | VP of Sales and Marketing (optional) | Pipeline, follow-ups, content |
+| VP of Finance (optional) | Cash, forecasts, budget, who owes what, big money decisions |
 | VP of Legal (optional) | Document review, contract dates, public claims |
 | VP of IP (optional) | Inventions, brands, trade secrets, their deadlines |
 
-Use only the roles you've installed. When two could own something, the President decides. Where the lines touch: Legal reads the contract, and IP watches what it says about ownership. Sales and Marketing writes the copy, and Legal checks the claims. Strategy watches competitors' business, and IP watches their filings.
+Use only the roles you've installed. When two could own something, the President decides. Where the lines touch: Legal reads the contract, and IP watches what it says about ownership. Sales and Marketing writes the copy, and Legal checks the claims. Sales and Marketing forecasts the deals, and Finance decides how much of that to count on as cash. Strategy watches competitors' business, and IP watches their filings.
 
 Keep each domain's data in its own lane. Do not mix data across separate businesses, clients, or confidential domains unless the user has explicitly said to.
 
