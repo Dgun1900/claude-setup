@@ -15,6 +15,7 @@ The everyday workhorses. Start with **skill-creator**; you'll use it to build an
 | **[skill-creator](./skill-creator/SKILL.md)** | Builds and edits all your other skills. Install this one first. |
 | **[daily-log](./daily-log/SKILL.md)** | Keeps a running journal of what happened each day. |
 | **[meeting-notes](./meeting-notes/SKILL.md)** | Turns rough notes or a transcript into clean notes, pulls out action items, and files them. |
+| **[voice-prompt](./voice-prompt/SKILL.md)** | Learns how you write, from a short interview and a few samples, and makes every draft sound like you. |
 | **[schedule](./schedule/SKILL.md)** | Helps you set up tasks that run automatically on a clock, in plain English. |
 | **[vault-index](./vault-index/SKILL.md)** | Keeps each folder's index up to date so your system's "table of contents" never goes stale. |
 
@@ -71,7 +72,7 @@ Optional additions once Tiers 1 and 2 are running and you've lived with them for
 ## Recommended build order
 
 ```
-Tier 1:  skill-creator → daily-log → meeting-notes → schedule → vault-index
+Tier 1:  skill-creator → daily-log → meeting-notes → voice-prompt → schedule → vault-index
    │
 Tier 2:  lessons-loop → end-of-session → VP Operating Protocol + rules → vp-ai → vp-inbox-intelligence
          → vp-strategy → vp-operations → president

@@ -294,7 +294,7 @@ Verification: ask honest-thinking-partner to challenge a real decision you're we
 
 What you build: a **voice profile** in `References/` — a detailed description of how you write, with rules and banned phrases ("zero tolerance for AI-sounding language"). Every content skill reads this first. Without it, everything sounds like a robot and readers can tell.
 
-Click-by-click — tell Claude:
+Click-by-click: install the **[voice-prompt](./skills/voice-prompt/SKILL.md)** skill and say "build my voice profile." You can do this as early as Tier 1; it helps with every email. Without the skill, tell Claude:
 
 > "Interview me about my writing voice — sentence length, tone, words I never use, words I favor, how I open and close. Then write a voice profile to References/ and add a rule to CLAUDE.md: read the voice profile before writing anything in my voice — emails, posts, articles, proposals."
 
@@ -413,6 +413,7 @@ Verification (if attempted): confirm a skill edit made on one machine appears on
 | daily-log (diary) | 1 | Journal significant daily events |
 | meeting-notes | 1 | Structure notes/transcripts, extract & route actions |
 | schedule | 1 | Create/edit scheduled tasks in plain English |
+| voice-prompt | 1 | Learn how you write; keep every draft in your voice |
 | vault-index | 1 | Rebuild folder indexes to match disk |
 | end-of-session | 1 | Close out a session: lessons, proposals, daily note, indexes, report |
 | VP of AI | 2 | Dispatcher, automation R&D, skill library |
@@ -500,6 +501,7 @@ Each entry records what changed, the date it was verified, and the source. Newes
 
 | Date verified | Change | Type | Source |
 |---|---|---|---|
+| 2026-12-29 | Added the voice-prompt skill, which builds the voice profile from Phase 3.1 and keeps it current. | addition | Not applicable |
 | 2026-12-29 | Scheduled tasks: replaced "run only while the computer is awake" with the current rule. Cloud tasks run on their own; a task that uses a local folder requires the computer. | fix | [Schedule recurring tasks](https://support.claude.com/en/articles/13854387-schedule-recurring-tasks-in-claude-cowork) |
 | 2026-12-29 | Installing skills: replaced the old menu steps with ZIP upload under Plugins or Customize, and added what an Enterprise owner has to turn on. | fix | [Use skills in Claude](https://support.claude.com/en/articles/12512180-use-skills-in-claude) |
 | 2026-12-29 | Getting started: Chat and Cowork may now be combined; removed `/setup-cowork`, which the help page no longer mentions; connectors are connected one by one; added the Ultra plan. | fix | [Get started with Claude Cowork](https://support.claude.com/en/articles/13345190-get-started-with-claude-cowork) |
