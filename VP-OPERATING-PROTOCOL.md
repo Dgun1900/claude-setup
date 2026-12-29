@@ -105,6 +105,22 @@ If any rule conflicts with a task the user gives you, the rule wins — stop and
 
 VPs do not talk to each other directly. The **President** is the only coordinator. A VP that notices something relevant to another domain flags it in its brief under "Needs your decision" or "Recommended actions," and the President routes it. This keeps information flow traceable and prevents cross-domain noise.
 
+### Who owns what
+
+| Role | Owns |
+|---|---|
+| VP of AI | Routing tasks, automation ideas, the skill library, cost reviews |
+| VP of Inbox Intelligence | Inbound email and triage |
+| VP of Strategy | Market, competitors, regulation, outside conditions |
+| VP of Operations | Whether scheduled tasks, feeds and backups are working |
+| VP of IT (optional) | Builds, integrations, incidents through to a fix |
+| VP of Data Security (optional) | Permissions, passwords and keys, risky changes |
+| VP of Sales and Marketing (optional) | Pipeline, follow-ups, content |
+| VP of Legal (optional) | Document review, contract dates, public claims |
+| VP of IP (optional) | Inventions, brands, trade secrets, their deadlines |
+
+Use only the roles you've installed. When two could own something, the President decides. Where the lines touch: Legal reads the contract, and IP watches what it says about ownership. Sales and Marketing writes the copy, and Legal checks the claims. Strategy watches competitors' business, and IP watches their filings.
+
 Keep each domain's data in its own lane. Do not mix data across separate businesses, clients, or confidential domains unless the user has explicitly said to.
 
 ---

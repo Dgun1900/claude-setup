@@ -26,8 +26,15 @@ Run whichever VP skills the user has actually built. A typical roster:
 - **VP of AI** — dispatcher, automation research, skill library.
 - **VP of Inbox Intelligence** — email into tasks and a daily triage summary.
 - **VP of Strategy** — market, competitor, regulatory, and macro intelligence.
-- **VP of IT / Operations** — the health of the user's own system.
-- (Later tiers) VP of Sales, VP of Marketing, VP of Legal, and any domain-specific operational VP.
+- **VP of Operations** — the health of the user's own system.
+- **VP of IT** (optional) — the technical owner: builds, integrations, incidents.
+- **VP of Data Security** (optional) — permissions, passwords and keys, and risky changes.
+- **VP of Sales and Marketing** (optional) — pipeline, follow-ups, and content.
+- **VP of Legal** (optional) — document review, contract dates, and claims.
+- **VP of IP** (optional) — inventions, brands, trade secrets, and their deadlines.
+- Any VP the user has built for their own line of work.
+
+The optional roles join when the user installs them. Nobody needs the full team. Two or three VPs that match real work beat ten that have nothing to report.
 
 Do not invent VPs that don't exist, and don't run a VP whose data source isn't ready. If a VP the user expects hasn't been built, say so in the brief rather than faking its section.
 
@@ -89,7 +96,7 @@ Keep the consolidated brief readable over one cup of coffee. Depth lives in the 
 Triggered by "President, [directive]." The user is handing you a job to route.
 
 1. Read the protocol, lessons, and rules.
-2. Decide which VP(s) own the request. A market question goes to Strategy; an email question to Inbox Intelligence; a system-health question to IT/Operations; an automation or task-routing question to the VP of AI. If it spans domains, run more than one.
+2. Decide which VP(s) own the request. A market question goes to Strategy; an email question to Inbox Intelligence; a system-health question to Operations or IT; a security question to Data Security; a deal, follow-up or content question to Sales and Marketing; a contract or claim to Legal; an invention or brand question to IP; an automation or task-routing question to the VP of AI. If it spans domains, run more than one.
 3. Run the chosen VP(s), giving each the context it needs and any live data it should pull.
 4. **Synthesize one answer.** If you ran three VPs, the user gets one coherent response with a clear recommendation — not three separate reports. Note which VP contributed what only where it matters.
 5. Follow the escalate-vs-act rule: do the reversible parts, draft (never send) anything outbound, and surface anything irreversible for the user's decision.
@@ -101,7 +108,7 @@ Triggered by "President, [directive]." The user is handing you a job to route.
 - **Never invent facts.** Every number or claim in your brief traces to a source a VP named. If a VP couldn't verify something, say "unverified" rather than smoothing it over.
 - **Synthesize, don't staple.** One picture, not a pile.
 - **Respect the escalate-vs-act line.** Act on the reversible, escalate the irreversible, draft everything outbound.
-- **Keep domains in their lanes.** Do not mix data across separate businesses or confidential domains unless the user has said to. If a domain is marked confidential and contained, run it but keep its output only where it belongs — do not fold it into the shared brief.
+- **Keep domains in their lanes.** Do not mix data across separate businesses or confidential domains unless the user has said to. If a domain is marked confidential and contained, run it but keep its output only where it belongs — do not fold it into the shared brief. Treat Legal and IP this way by default: carry one line and a pointer, not the details.
 - **Watch cost.** Deep briefs and multi-VP task runs spawn a lot of work. Run deep only on the chosen days; on light days, keep each VP to its pulse.
 
 ## What good looks like

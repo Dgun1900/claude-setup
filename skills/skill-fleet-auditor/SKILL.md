@@ -76,7 +76,7 @@ Format: `marker id | grep pattern | why it is drift | source of truth`. Patterns
 
 **This list is yours to build.** The markers below are illustrative examples of the *categories* worth tracking — swap in the real retired names, paths, and IDs from your own system. Every time something in your workspace is retired, renamed, or replaced, add a marker so the next audit catches any skill that didn't get the memo.
 
-- SPLIT-ROLE | `vp-sales-and-marketing` | this role split into `vp-sales` + `vp-marketing`; any skill still naming the combined role is stale | Skills index, `lessons.md`
+- SPLIT-ROLE | `old-combined-role` | this role split into two; any skill still naming the combined role is stale | Skills index, `lessons.md`
 - RETIRED-ROLE | `old-vp-name` | this role was consolidated into another; permitted only as a "retired, do not use" line | the surviving skill, `lessons.md`
 - RETIRED-TOOL | `OldTaskApp|old-task-app` | this tool was retired; permitted only as a single "retired, do not use" line | `CLAUDE.md` task routing
 - DEAD-PATH | `Reports/old_summary_file` | this pipeline was retired; the current source of truth is a different folder | the current pipeline's doc
