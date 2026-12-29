@@ -28,8 +28,9 @@ Before saving any recurring task:
 
 ## Important limits to tell the user
 
-- Scheduled tasks run **only while the computer is awake and the Claude desktop app is open.** If the machine is asleep or the app is closed when a task is due, that run is skipped and runs once when the computer wakes or the app reopens.
-- For anything that must run overnight or at a precise time, the machine needs to stay awake and the app open. Say this explicitly when the user schedules an early-morning or overnight task.
+- **Where it runs decides whether the computer has to be on.** A task that uses only connected services (email, calendar, task manager) runs in the cloud, even when the computer is asleep. A task that needs a folder on the user's computer, such as their vault, turns on **"Require this computer"** and runs only while that computer is awake and the Claude desktop app is open.
+- Almost everything in this system reads or writes the vault, so assume the second case unless the vault isn't needed. Say this explicitly when the user schedules an early-morning or overnight task.
+- On Team and Enterprise plans, an administrator controls whether cloud tasks and access to the user's computer are available. If an option is missing, that is the likely reason.
 
 ## Worked example
 
@@ -39,7 +40,7 @@ You confirm the three things, then set a task with a self-contained prompt like:
 
 > "Read today's calendar, my open tasks, and emails from the last 18 hours. Write a concise brief to `Daily Notes/` named `YYMMDD Morning Brief.md` with three sections: Top 3 priorities, Meetings today, and Needs a reply today. If any source can't be read, note that in the brief rather than skipping it silently."
 
-Cadence: weekdays, 6:30am. Then you read it back: *"This will run once each weekday (Monday–Friday) at 6:30am, and only while your computer is awake and the app is open. That's five runs a week. Good?"*
+Cadence: weekdays, 6:30am. Then you read it back: *"This will run once each weekday (Monday–Friday) at 6:30am, and because it saves to your vault, only while your computer is awake and the app is open. That's five runs a week. Good?"*
 
 ## When editing a scheduled task
 

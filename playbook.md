@@ -4,7 +4,7 @@
 
 Version 1.0 · Generalized build plan · No company-specific or personal data included
 
-**Last verified against Claude Cowork: 2026-06-30.** Claude's desktop app changes often. The steps below are checked automatically on a weekly cadence by the guide-updater loop; see the Changelog at the end of this document for what changed and when. If a menu label or step does not match your screen, trust your screen and check the Changelog for a recent update.
+**Setup steps last checked against Anthropic's help pages: 2026-12-29.** Claude's desktop app changes often. See the Changelog at the end of this document for what changed and when. If a menu label or step does not match your screen, trust your screen and check the Changelog for a recent update.
 
 ---
 
@@ -18,7 +18,7 @@ Every phase follows the same shape: **Goal → What you build → Click-by-click
 
 A note on terms: throughout this document, *skill* means a packaged instruction set Claude can trigger by name; *plugin* means a bundle of skills, connectors, and sub-agents; *connector* means a link to an outside tool (your email, calendar, task manager, etc.); *scheduled task* means a prompt that runs automatically on a clock; *workspace folder* means the single folder on your computer where the whole system lives and saves its work. This folder is the spine of everything — think of it as the system's filing cabinet and memory.
 
-**Time and cost expectations.** Tier 0–1 is a single afternoon. The full build (Tiers 0–4) is realistically two to four weeks of part-time evenings, because you want to *live with* each tier before adding the next. Cowork requires a paid Claude plan (Pro, Max, Team, or Enterprise as of this writing — confirm current plan requirements in the Claude app before you start). Heavy use of scheduled tasks and sub-agents consumes usage allowance quickly; Tier 4 includes a cost-control discipline specifically for this.
+**Time and cost expectations.** Tier 0–1 is a single afternoon. The full build (Tiers 0–4) is realistically two to four weeks of part-time evenings, because you want to *live with* each tier before adding the next. Cowork requires a paid Claude plan (Pro, Max, Ultra, Team, or Enterprise as of this writing; on Enterprise an owner may need to turn features on — confirm current plan requirements in the Claude app before you start). Heavy use of scheduled tasks and sub-agents consumes usage allowance quickly; Tier 4 includes a cost-control discipline specifically for this.
 
 ---
 
@@ -53,9 +53,9 @@ Click-by-click:
 1. Confirm you hold a paid Claude plan that includes Cowork (check the Claude website's plan page — do not assume; plan tiers change). If not, upgrade before continuing.
 2. Download the Claude desktop app for your operating system from the official Claude site and install it the way you install any app (open the downloaded file, follow the prompts).
 3. Open the app and sign in with the account that holds your paid plan.
-4. Open Claude Desktop and find the mode selector that includes "Chat" and a "Cowork" tab. Click the "Cowork" tab to switch into Cowork's "Tasks" mode. If you do not see it, your plan may not include it yet -- recheck step 1.
+4. Look at the message box. If it offers "Chat" and "Cowork", choose "Cowork". If it offers no choice, you may have the newer version, where the two are combined, and there is nothing to switch.
 
-Verification: the Chat/Cowork mode selector is visible, clicking the Cowork tab puts you in "Tasks" mode, and you can describe a task and have Claude respond.
+Verification: describe a small task and have Claude do it. If you can't add a folder in the next phase, Cowork may not be turned on for you: recheck step 1, or ask whoever manages Claude at your company.
 
 ## Phase 0.2 — Create the workspace folder
 
@@ -64,23 +64,23 @@ What you build: the single home folder for the entire system.
 Click-by-click:
 
 1. On your computer, create one new folder somewhere stable and backed-up (for example, inside your documents or a synced cloud-drive folder). Name it something simple like `AI Workspace`. This is your **vault**.
-2. Back in Claude, select this folder as the local working folder for your Cowork session. Claude can now read from and write to it. (Folder-specific instructions can be added later, and Claude can update them itself during a session.)
+2. Back in Claude, add this folder to your session from the message box. Claude can now read from and write to it. (Folder-specific instructions can be added later, and Claude can update them itself during a session.)
 
 Verification: ask Claude, *"List the files in my working folder."* It should report the folder is empty (or nearly so). That confirms the connection.
 
-## Phase 0.3 — Run guided setup and connect core tools
+## Phase 0.3 — Connect core tools
 
-What you build: your first role-matched plugin and the connectors your work depends on.
+What you build: the connectors your work depends on.
 
 Click-by-click:
 
-1. In a Cowork chat, type `/setup-cowork` and press enter. Claude walks you through picking a role, installing a matched plugin, and connecting tools.
-2. Connect your **core four** as prompted. Tool-agnostic — connect whichever you actually use:
+1. Open the connectors page: **Customize → Connectors** in the app, or claude.ai/customize/connectors. In newer versions, look under **Plugins** in the left sidebar.
+2. Connect your **core four**: find each one, select **Connect to Claude**, and sign in. On a company plan, **Request** in place of a connect button means an owner has to add it first. Tool-agnostic — connect whichever you actually use:
    - **Email + calendar** (e.g., a Google Workspace or Microsoft 365 account)
    - **File storage** (often the same account as above)
    - **Task/project manager** (whatever you run your to-dos in)
    - **Chat/comms** (your team messaging tool), if you have one
-3. If you want to browse available add-ons, open the **Customize** menu in the left sidebar — it brings plugins, skills, and connectors together in one place.
+3. If you want to browse available add-ons, the same place holds plugins and skills as well.
 
 Verification: ask Claude to do one tiny real thing through each connector — *"What's on my calendar tomorrow?"*, *"List my 3 most recent emails,"* *"Show my open tasks."* Each should return live data. If one fails, fix that connector before moving on.
 
@@ -168,31 +168,43 @@ Verification: correct Claude on something trivial ("actually, always call it X n
 What you build — five small skills that pay for themselves daily. Build each by telling Claude what you want; the **skill-creator** (below) writes the skill file. Save each to your `Skills/` folder and install it.
 
 1. **skill-creator** — the meta-skill that builds and edits other skills. Build this first. Tell Claude: *"I want a skill that helps me create new skills from a plain-English description, and edit existing ones. It should ask what triggers the skill, what it does step by step, and where it saves output."* Everything below gets built with this.
-2. **daily-log (diary)** — logs significant events each day to `Daily Notes/`. Triggers on "log this," "end of session," or automatically when meaningful work happened.
+2. **daily-log (diary)** — logs significant events each day to `Daily Notes/`. Triggers on "log this," or automatically when meaningful work happened.
 3. **meeting-notes** — cleans up rough notes or a pasted transcript, structures them, extracts action items, routes those items to your task manager, and files the notes in `Meetings/`.
 4. **schedule** — a helper that creates and edits scheduled tasks in plain English. (Cowork has a built-in `/schedule`; this skill wraps it with your conventions.)
 5. **vault-index** — rebuilds the `index.md` in every folder to reflect what's actually on disk. Run it after any session that creates or moves many files, so the system's self-description never goes stale.
 
-Click-by-click for each: open a chat, invoke skill-creator, describe the skill, review the generated skill file, save it to `Skills/`, then install it via the **Customize → Skills** menu. Test the trigger phrase.
+Click-by-click for each: open a chat, invoke skill-creator, describe the skill, review the generated skill file, save it to `Skills/`, then install it by uploading a ZIP of its folder ([step-by-step here](./skills/README.md#how-to-install-a-skill-in-claude)). Test the trigger phrase.
 
 Verification: trigger each skill by its phrase and confirm it does the right thing and saves output to the right folder. For meeting-notes, paste a fake transcript and confirm action items land in your task manager.
 
-## Phase 1.4 — Your first scheduled task: the simple morning brief
+## Phase 1.4 — The end-of-session protocol
+
+What you build: one habit that ties the last three phases together. You say "end of session," and Claude works through a fixed list: decisions waiting on you, any lessons it missed, a weekly review of the lessons file, ideas for improving the setup, a recap in your daily note, updated indexes, and a short report.
+
+Why it matters: the next session starts by reading what this one saved. Skip it and you spend the first ten minutes of every session explaining what happened yesterday.
+
+Click-by-click: install the **[end-of-session](./skills/end-of-session/SKILL.md)** skill. The first time you use it, it saves the steps to `Processes/End-of-Session Protocol.md`. That file is yours: change the steps there and Claude follows your version. Then tell Claude:
+
+> "Add a line to CLAUDE.md: follow Processes/End-of-Session Protocol.md whenever I say 'end of session'."
+
+Verification: do a small piece of real work, then say "end of session." Open today's file in `Daily Notes/` and confirm the recap is there and true.
+
+## Phase 1.5 — Your first scheduled task: the simple morning brief
 
 What you build: one scheduled task that, each weekday morning, reads your calendar, your open tasks, and your recent email, and writes a short "here's your day" note to `Daily Notes/`.
 
 Click-by-click:
 
-1. In a Cowork chat, type `/schedule`.
+1. Open **Scheduled** in the left sidebar, choose **New task**, then **Create with Claude**. You can also type `/schedule`.
 2. Give it a prompt like: *"Each weekday at 6:30am, read my calendar for today, my open tasks, and emails from the last 18 hours, and write a concise morning brief to Daily Notes with: top 3 priorities, meetings, and anything needing a reply today."*
 3. Pick the cadence (weekdays, 6:30am).
 4. Save. View it under **Scheduled** in the left sidebar.
 
-Note: scheduled tasks run only while your computer is awake and the Claude desktop app is open. If the machine is asleep or the app is closed at fire time, Cowork skips that run and runs it once when the computer wakes or you reopen the app. Plan any overnight task around a machine that stays awake (Tier 4.6 covers this).
+Note: where a task runs decides whether your computer has to be on. A task that uses only connected services runs in the cloud, even while your computer sleeps. A task that uses a folder on your computer, as this one does when it saves to your vault, turns on **"Require this computer"** and runs only while the computer is awake and the Claude desktop app is open. Plan any overnight task that touches the vault around a machine that stays awake (Tier 4.6 covers this).
 
 Verification: run the scheduled task on demand (don't wait for morning). Confirm a brief appears in `Daily Notes/` and is accurate against your real calendar and inbox.
 
-**Tier 1 complete when:** Claude reliably follows your hard rules, logs corrections to lessons.md on its own, the five utility skills work, and a morning brief lands automatically. Live here for a week before Tier 2.
+**Tier 1 complete when:** Claude reliably follows your hard rules, logs corrections to lessons.md on its own, the five utility skills work, "end of session" leaves a true recap in your daily note, and a morning brief lands automatically. Live here for a week before Tier 2.
 
 ---
 
@@ -402,6 +414,7 @@ Verification (if attempted): confirm a skill edit made on one machine appears on
 | meeting-notes | 1 | Structure notes/transcripts, extract & route actions |
 | schedule | 1 | Create/edit scheduled tasks in plain English |
 | vault-index | 1 | Rebuild folder indexes to match disk |
+| end-of-session | 1 | Close out a session: lessons, proposals, daily note, indexes, report |
 | VP of AI | 2 | Dispatcher, automation R&D, skill library |
 | VP of Inbox Intelligence | 2 | Email → tasks + daily triage (reads digest) |
 | VP of Strategy | 2 | Market, competitor, regulatory, macro intel |
@@ -444,7 +457,7 @@ No-speculation · Drafts-only email · Confidentiality/sensitive-terms gate (if 
 ```
 Tier 0  Install → Vault folder → Connect tools → CLAUDE.md → Folder skeleton
    │
-Tier 1  Hard rules → lessons.md loop → skill-creator → utility skills → first scheduled brief
+Tier 1  Hard rules → lessons.md loop → skill-creator → utility skills → end-of-session → first scheduled brief
    │
 Tier 2  Knowledge loop → VPs (AI first) → Operating Protocol → President → email digest pipeline → advisory skills
    │
@@ -483,10 +496,15 @@ That's the destination. Start at Tier 0 this afternoon.
 
 ## Changelog
 
-This section is maintained automatically by the guide-updater loop. Each entry records what changed, the date it was verified, and the source. Newest first. The "Last verified" date in the header reflects the most recent successful check, even when nothing changed.
+Each entry records what changed, the date it was verified, and the source. Newest first. The "Last verified" date in the header reflects the most recent successful check, even when nothing changed.
 
 | Date verified | Change | Type | Source |
 |---|---|---|---|
+| 2026-12-29 | Scheduled tasks: replaced "run only while the computer is awake" with the current rule. Cloud tasks run on their own; a task that uses a local folder requires the computer. | fix | [Schedule recurring tasks](https://support.claude.com/en/articles/13854387-schedule-recurring-tasks-in-claude-cowork) |
+| 2026-12-29 | Installing skills: replaced the old menu steps with ZIP upload under Plugins or Customize, and added what an Enterprise owner has to turn on. | fix | [Use skills in Claude](https://support.claude.com/en/articles/12512180-use-skills-in-claude) |
+| 2026-12-29 | Getting started: Chat and Cowork may now be combined; removed `/setup-cowork`, which the help page no longer mentions; connectors are connected one by one; added the Ultra plan. | fix | [Get started with Claude Cowork](https://support.claude.com/en/articles/13345190-get-started-with-claude-cowork) |
+| 2026-12-29 | Fixed the header of two skills that could be refused on upload: skill-fleet-auditor (could not be read) and honest-thinking-partner (description over 1,024 characters). | fix | [Use skills in Claude](https://support.claude.com/en/articles/12512180-use-skills-in-claude) |
+| 2026-12-29 | Added the end-of-session skill and protocol (new Phase 1.4; the first scheduled task is now Phase 1.5). President: start and completed markers, reuse of today's brief, and carrying on when a source fails. | addition | Not applicable |
 | 2026-06-30 | Corrected the Cowork entry flow in Phases 0.1-0.2: you enter via the Chat/Cowork mode selector and the "Cowork" tab (which switches to "Tasks" mode), not a "Work in a folder" option. Removed the stale "Work in a folder" label. | fix | [Get started with Claude Cowork](https://support.claude.com/en/articles/13345190-get-started-with-claude-cowork) (fetched 2026-06-30) |
 | 2026-06-29 | Corrected the Claude Desktop changelog source link to the current slug (docs/cowork/changelog); the previously listed docs/cowork/claude-desktop-changelog slug was wrong. | fix | https://claude.com/docs/cowork/changelog |
 | 2026-06-29 | Re-verified plan tiers (Pro, Max, Team, Enterprise; macOS/Windows only), /setup-cowork, /schedule, the scheduled-task awake/app-open caveat, the Customize sidebar menu, and the browse-directory slug against the Cowork help center and Release notes. No changes. | verified -- no change | https://support.claude.com/en/articles/12138966-release-notes |

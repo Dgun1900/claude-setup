@@ -38,6 +38,7 @@ You keep the workspace's `Skills/` folder honest.
 2. Flag skills that overlap (two skills doing the same job), skills that no longer fire, and skills whose folder names or output paths have drifted from the workspace conventions.
 3. When a skill needs building or editing, use the skill-creator skill — you don't hand-write skill files, you drive the meta-skill.
 4. Keep the library as the source of truth: every skill the user relies on has a current copy saved here.
+5. Compare each saved skill with the installed one. List any where the saved copy is newer, so the user can re-install it. Saving a change does not install it, and this gap is easy to miss.
 
 ## Job 4 — Cost review gate
 

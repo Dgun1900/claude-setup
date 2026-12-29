@@ -1,6 +1,6 @@
 ---
 name: daily-log
-description: A daily activity journal (a diary) that captures what actually happened during a work session so nothing meaningful is lost. Logs tasks created or completed, meetings and calls held, decisions made and their reasoning, new facts or insights learned, and files, skills, or automations built or changed. Trigger whenever the user says "log this", "add to my diary", "note this down", "save this to my journal", "diary this", "record today", or "end of session" — and also automatically at the close of any session where meaningful work happened. Writes dated entries to the Daily Notes folder, appending to today's file if it already exists.
+description: A daily activity journal (a diary) that captures what actually happened during a work session so nothing meaningful is lost. Logs tasks created or completed, meetings and calls held, decisions made and their reasoning, new facts or insights learned, and files, skills, or automations built or changed. Trigger whenever the user says "log this", "add to my diary", "note this down", "save this to my journal", "diary this", or "record today" — and also automatically at the close of any session where meaningful work happened. For "end of session", the end-of-session skill runs the full close-out and uses this skill for its daily note step. Writes dated entries to the Daily Notes folder, appending to today's file if it already exists.
 ---
 
 # Daily Log
@@ -74,6 +74,8 @@ You write (or append) to `Daily Notes/260704.md`:
 Note there is no "Learned" section because nothing new was learned this session — you omit empty sections rather than padding them.
 
 ## When to fire automatically
+
+If the **end-of-session** skill is installed and the user is closing the session, let that skill lead. It covers lessons, proposals and indexes as well, and calls for this log as one of its steps. Write one entry, not two.
 
 At the end of a session where real work happened — meetings processed, files created, decisions made, something built — either log it and tell the user you did, or offer to. Use judgment: a session that was just a quick lookup or a chat does not need an entry.
 
