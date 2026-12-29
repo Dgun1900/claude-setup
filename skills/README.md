@@ -27,6 +27,7 @@ Once the utilities are working and you've lived with them for a week or two, sta
 | Skill | Purpose |
 |---|---|
 | **[lessons-loop](./lessons-loop/SKILL.md)** | The self-improvement loop: captures every correction to `Task Board/lessons.md` the instant it happens, and reads it at session start. Set this up early. |
+| **[end-of-session](./end-of-session/SKILL.md)** | Closes out a work session: decisions waiting on you, missed lessons, a weekly lessons review, proposals, the daily note, indexes, and a short report. Say "end of session". Set this up right after lessons-loop. |
 | **[vp-ai](./vp-ai/SKILL.md)** | The dispatcher. Routes tasks, researches automation opportunities, maintains the skill library, reviews schedules for cost. Build this VP first. |
 | **[vp-inbox-intelligence](./vp-inbox-intelligence/SKILL.md)** | Turns inbound email into tasks and a daily triage summary. Reads a pre-staged digest file — never live-fetches, never sends. |
 | **[vp-strategy](./vp-strategy/SKILL.md)** | Monitors your market, competitors, regulation, and macro conditions; produces a standing intelligence brief. |
@@ -72,7 +73,7 @@ Optional additions once Tiers 1 and 2 are running and you've lived with them for
 ```
 Tier 1:  skill-creator → daily-log → meeting-notes → schedule → vault-index
    │
-Tier 2:  lessons-loop → VP Operating Protocol + rules → vp-ai → vp-inbox-intelligence
+Tier 2:  lessons-loop → end-of-session → VP Operating Protocol + rules → vp-ai → vp-inbox-intelligence
          → vp-strategy → vp-operations → president
 ```
 
@@ -82,24 +83,30 @@ Hard dependencies to respect: **skill-creator** before any other skill; the **op
 
 ## How to install a skill in Claude
 
-Two easy options. Both work — pick whichever feels simpler.
+You need two things: the skill's folder, and a ZIP of it. Claude can make the ZIP for you.
 
-### Option A — Let Claude install it (easiest)
+### Step 1: Make the ZIP
 
-1. Open a Cowork chat with your workspace folder connected.
-2. Save the skill's folder (for example, the `president` folder) into your workspace's `Skills/` folder.
-3. Ask Claude: *"Install the skill in my Skills/president folder."*
-4. Claude walks you through it.
+1. Download this repo (green **Code** button, then **Download ZIP**), unzip it, and move it into your workspace folder.
+2. In a session with your workspace folder connected, paste this, changing the name to the skill you want:
 
-### Option B — Use the Customize menu
+> "Find the `daily-log` skill in the claude-setup folder. Tell me in one sentence what it does. Copy its folder into my `Skills` folder, then make a ZIP of it with the skill folder itself at the top level. Tell me where the ZIP is."
 
-1. In the Claude desktop app, open the **Customize** menu in the left sidebar. This is where plugins, skills, and connectors all live in one place.
-2. Choose **Skills**.
-3. Add the skill from the folder where you saved it.
+### Step 2: Upload it
+
+- **If you see "Plugins" in the left sidebar:** click **Plugins**, then **Add**, then **Upload plugin**, and choose the ZIP.
+- **If you see "Customize" instead:** click **Customize**, then **Skills**, then the **+** button, then **Create skill**, then **Upload a skill**, and choose the ZIP.
+
+### If it doesn't work
+
+- **There is no upload option.** On a company (Enterprise) plan, an owner has to turn on **Skills** and **Code execution and file creation** in **Organization settings > Plugins & skills**, on the **Policy** tab. Send them that line.
+- **The upload is refused.** The folder name has to match the `name` at the top of the skill's `SKILL.md`, and the ZIP has to contain the folder, not only the files inside it. Ask Claude to check both and make the ZIP again.
 
 ### After installing
 
-Test it by typing one of its **trigger phrases** (listed at the top of each skill's file). For example, "good morning" should fire the President in briefing mode. If it responds the way the skill describes, you're set.
+Start a new session and type one of the skill's **trigger phrases** (listed at the top of each skill's file). For example, "log this" should fire daily-log. If it responds the way the skill describes, you're set.
+
+**When you change a skill later, upload it again.** Editing the copy in your `Skills/` folder does not change the installed one.
 
 ---
 

@@ -30,11 +30,21 @@ Append a dated bullet. Be specific and actionable — a future session should be
 - 2026-07-04 — [what the lesson is]. Was doing [X]; should do [Y].
 ```
 
-If the lesson should also change a durable artifact — a skill, a rule, a scheduled task, a reference doc — update that artifact **in the same step**, then note in the entry that you did. A lesson that contradicts a skill's instructions but doesn't fix the skill will just get overridden by the skill next time.
+If the lesson should also change a durable artifact — a skill, a rule, a scheduled task, a reference doc — update that artifact **in the same step**, then note in the entry that you did. A lesson that contradicts a skill's instructions but doesn't fix the skill will just get overridden by the skill next time. Mark the entry `[built in]` once the fix is in place, so a later review knows it can be retired.
 
 ## The read half — check at session start
 
 At the start of every session (and every VP and President run), read `Task Board/lessons.md` before doing work. Anything in there **overrides your defaults.** If a lesson conflicts with a skill or the operating protocol, follow the lesson and note the conflict so it can be reconciled.
+
+## Keep the log short enough to read
+
+A log that grows forever stops being read. Once a week, usually as part of the **end-of-session** skill:
+
+1. Point out duplicates, lessons that contradict each other, and entries marked `[built in]`.
+2. Propose what to combine or move to `Archive/`. Wait for the user's yes before removing anything.
+3. Update the `Last reviewed:` date at the top of the file.
+
+If the log is still long, read the last 30 days in full at session start and search the rest by keyword when a task touches an older topic.
 
 ## Confidential domains
 
@@ -48,6 +58,8 @@ When first setting this up, create `Task Board/lessons.md` with this starter con
 # Lessons
 
 A running log of corrections, new facts, and preferences. Every session reads this at the start and follows it. Every session appends to it the moment something is learned — immediately, not at session end. Newest entries at the bottom. One file for the whole workspace.
+
+Last reviewed: YYYY-MM-DD
 
 ## How entries look
 

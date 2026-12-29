@@ -27,13 +27,14 @@ Take it slowly. The guide is built in "tiers" — you set up a solid foundation 
 The repo now includes the full system, not just the basics:
 
 - **Tier 1 utility skills** — the everyday workhorses (build a skill, log your day, clean up meeting notes, schedule tasks, keep your indexes fresh).
-- **The Tier 2 orchestration layer** — a **President** that coordinates specialized **VP** roles (AI/dispatcher, Inbox Intelligence, Strategy, IT/Operations) into one consolidated morning briefing, plus a shared **VP Operating Protocol** and a set of non-negotiable **rules**.
+- **The end-of-session protocol** — one phrase that saves what happened, what Claude learned, and what is waiting on you, so the next session starts where you left off.
+- **The Tier 2 orchestration layer** — a **President** that coordinates specialized **VP** roles (AI/dispatcher, Inbox Intelligence, Strategy, Operations, IT, Data Security) into one consolidated morning briefing, plus a shared **VP Operating Protocol** and a set of non-negotiable **rules**.
 
 Start at the bottom. Even though the executive team is included, beginners should stand up **Tier 0 and Tier 1 first** and live with them before building the President and the VPs. The orchestration layer only pays off once the foundation underneath it is trustworthy.
 
-## This guide stays current
+## Keeping up with app changes
 
-Claude's app changes often. This guide is checked and refreshed on a regular schedule, so what you read here should match what's on your screen. If a menu name or step ever looks different, trust your screen and check the "Changelog" at the bottom of the playbook for the latest updates.
+Claude's app changes often. The setup steps were last checked against Anthropic's help pages on December 29, 2026. If a menu name or step ever looks different, trust your screen and check the "Changelog" at the bottom of the playbook for the latest updates.
 
 ## A note on questions
 

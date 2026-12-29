@@ -1,6 +1,6 @@
 ---
 name: skill-fleet-auditor
-description: Monthly propose-only consistency audit of every SKILL.md in your Skills/ library. Detects drift between your skills and current reality: retired role names and systems, dead file paths and workflow IDs, expired dated items, hardcoded connector IDs, divergent copies of canonical files, and cross-file contract mismatches (one skill writing where another does not read). Produces a findings report and routes each fix as a proposal for you to approve. Never edits a skill. Trigger on "run the skill audit", "skill fleet audit", "audit the skills", "skill consistency check", "check the skills for drift", or the monthly scheduled audit task.
+description: Monthly propose-only consistency audit of every SKILL.md in your Skills/ library. Detects drift between your skills and current reality — retired role names and systems, dead file paths and workflow IDs, expired dated items, hardcoded connector IDs, divergent copies of canonical files, and cross-file contract mismatches (one skill writing where another does not read). Produces a findings report and routes each fix as a proposal for you to approve. Never edits a skill. Trigger on "run the skill audit", "skill fleet audit", "audit the skills", "skill consistency check", "check the skills for drift", or the monthly scheduled audit task.
 ---
 
 # Skill Fleet Auditor

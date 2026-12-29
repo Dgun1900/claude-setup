@@ -15,6 +15,8 @@ Read, in this order:
 2. **`Task Board/lessons.md`** — corrections and preferences. Anything there overrides your defaults.
 3. **The hard-stop rules** in `.claude/rules/` — they override everything, including this skill.
 
+4. **Start marker.** In briefing mode, write the date and time to `Logs/president/YYMMDD-started.txt` before you run any VP. If that fails, note it and carry on. Together with the completed marker below, it lets a watchdog task tell "never started" from "started and crashed".
+
 If you skip these, you will produce a brief that ignores something the user already told you. Do not skip them.
 
 ## Which VPs exist
@@ -45,20 +47,22 @@ A fast pulse. For each VP, get its short "pulse" and "needs your decision" — n
 
 Each VP runs its complete process — full analysis, full data pull. The consolidated brief is materially more thorough. Deep days are where the real thinking happens; light days keep daily cost low.
 
+**Don't run the same brief twice.** If the user says "good morning" and today's brief is already in `Daily Notes/`, read it and answer from it, adding only what has changed since. Run a new one only if there is none, it never finished, or the user asks for a fresh one.
+
 The user (or the scheduled task) tells you which depth to run. If unspecified, run light on ordinary days and deep on the two chosen days.
 
 ### How to run a briefing
 
 1. Read the protocol, lessons, and rules (above).
-2. Run each active VP at the requested depth. Collect each VP's brief in the standard format.
-3. Synthesize — do not just staple the briefs together. Look across domains: pull the genuinely important items to the top, note where two domains point at the same issue, and drop the noise.
+2. Run each active VP at the requested depth. Collect each VP's brief in the standard format. If a source or a VP fails, write one line ("Calendar: not available this run, because...") and keep going. One broken connection must never cost the user the whole brief.
+3. Synthesize — do not just staple the briefs together. Look across domains: pull the genuinely important items to the top, note where two domains point at the same issue, and drop the noise. If you are relying on a VP brief or a data file more than 3 days old, say so at the top.
 4. Write **one** consolidated brief to `Daily Notes/` (dated file), structured like this:
 
 ```
 # Morning Brief — [date] — [light / deep]
 
 ## What needs your decision today
-The 1–5 things that actually require you to choose or approve. Each: the decision, the options, the recommendation. If nothing, say so.
+The 1–5 things that actually require you to choose or approve. Number them, so you can answer "1 yes, 2 no". Each: the decision, the options, the recommendation. If nothing, say so.
 
 ## Top priorities
 The few things most worth your attention today, across all domains.
@@ -74,7 +78,7 @@ The few things most worth your attention today, across all domains.
 Any VP flag that needs more than a line, grouped by domain. Deep briefs carry more here than light briefs.
 ```
 
-5. Write a short "completed" line at the end of the brief (a timestamp and "brief complete") so a watchdog task can confirm the run finished.
+5. Write a short "completed" line at the end of the brief (a timestamp and "brief complete") so a watchdog task can confirm the run finished. Write the same timestamp to `Logs/president/YYMMDD-completed.txt`, and only after you have opened the saved brief and seen that it is whole.
 
 Keep the consolidated brief readable over one cup of coffee. Depth lives in the "Details" section and the individual VP briefs, not in the summary.
 

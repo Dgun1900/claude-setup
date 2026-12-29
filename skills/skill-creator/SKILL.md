@@ -27,7 +27,7 @@ Then write the skill:
 - Below the frontmatter, write the body in plain, direct sentences: a one-line statement of what the skill does and when it runs, the numbered steps in order, a concrete example if the output has a specific shape, the output location and naming convention, edge-case handling, hard limits, and a short "what good looks like" close.
 - Use the folder names and file-naming convention already established in the user's workspace — dated `YYMMDD Descriptive Name` files unless the user says otherwise.
 
-Save the finished skill to the user's `Skills/` folder so they always have a source copy, then tell them how to install it (via the Customize menu, or by asking Claude to install it) and give them the exact trigger phrase to test.
+Save the finished skill to the user's `Skills/` folder so they always have a source copy, then tell them how to install it (see "How to install a skill" in the skills README: zip the skill's folder and upload it) and give them the exact trigger phrase to test.
 
 ## When editing an existing skill
 
@@ -35,7 +35,7 @@ Save the finished skill to the user's `Skills/` folder so they always have a sou
 2. Confirm with the user exactly what should change and why.
 3. Make the smallest edit that achieves it. Do not rewrite working sections you were not asked to touch.
 4. If the problem is that the skill fires at the wrong times, the fix is almost always in the `description` — add the phrases the user actually uses, and add explicit exclusions for the cases that were misfiring.
-5. Save back to the same location and remind the user to re-install so the change takes effect.
+5. Save back to the same location and remind the user to re-install so the change takes effect. Editing the saved copy does not change the installed one. If the two are allowed to differ, the user ends up running an old version without knowing it.
 
 ## Writing descriptions that trigger reliably
 
