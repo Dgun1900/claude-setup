@@ -35,6 +35,9 @@ Once the utilities are working and you've lived with them for a week or two, sta
 | **[vp-operations](./vp-operations/SKILL.md)** | Watches the health of your own system: are scheduled tasks firing, feeds fresh, dashboards current. |
 | **[vp-it](./vp-it/SKILL.md)** | The technical owner: watches scheduled jobs, data feeds, dashboards, and integrations, tracks build progress, and owns incident response through to a verified fix. Goes deeper than Operations; reads code and systems read-only. |
 | **[vp-data-security](./vp-data-security/SKILL.md)** | The standing owner of your security posture: permission-scope audits, secrets hygiene, a recurring security scan, and a risk screen on proposed changes before they go live. |
+| **[vp-sales-marketing](./vp-sales-marketing/SKILL.md)** | Watches the pipeline, finds follow-ups and stalled deals, plans and drafts marketing. Sends nothing. |
+| **[vp-legal](./vp-legal/SKILL.md)** | First read on contracts in plain English, contract dates, risky claims, and questions for your lawyer. Not a lawyer. |
+| **[vp-ip](./vp-ip/SKILL.md)** | Tracks inventions, brand names and trade secrets, their deadlines, and what to ask your attorney before going public. Not a lawyer. |
 | **[president](./president/SKILL.md)** | Orchestrates the VPs. Briefing mode runs each VP and writes one consolidated brief; task mode ("President, do X") routes a directive to the right VP(s). Build this last. |
 
 ### Two supporting pieces the executive team reads
@@ -79,6 +82,8 @@ Tier 2:  lessons-loop → end-of-session → VP Operating Protocol + rules → v
 ```
 
 Hard dependencies to respect: **skill-creator** before any other skill; the **operating protocol and at least one VP** before the President; a **pre-staged email digest** (a scheduled task) before relying on the Inbox VP. Don't build a VP for a domain you don't actually work in yet — build to real need.
+
+**Which VPs to pick.** Start with vp-ai, vp-strategy and vp-operations. The others (vp-inbox-intelligence, vp-it, vp-data-security, vp-sales-marketing, vp-legal, vp-ip) are optional. Add one when you have real work for it, and install the President again only if you've changed it: it runs whichever VPs you have.
 
 ---
 
