@@ -28,7 +28,7 @@ The repo now includes the full system, not just the basics:
 
 - **Tier 1 utility skills** — the everyday workhorses (build a skill, log your day, clean up meeting notes, schedule tasks, keep your indexes fresh).
 - **The end-of-session protocol** — one phrase that saves what happened, what Claude learned, and what is waiting on you, so the next session starts where you left off.
-- **The Tier 2 orchestration layer** — a **President** that coordinates specialized **VP** roles (AI/dispatcher, Inbox Intelligence, Strategy, Operations, IT, Data Security, Sales and Marketing, Legal, IP) into one consolidated morning briefing, plus a shared **VP Operating Protocol** and a set of non-negotiable **rules**.
+- **The Tier 2 orchestration layer** — a **President** that coordinates specialized **VP** roles (AI/dispatcher, Inbox Intelligence, Strategy, Operations, IT, Data Security, Sales and Marketing, Finance, Legal, IP) into one consolidated morning briefing, plus a shared **VP Operating Protocol** and a set of non-negotiable **rules**.
 
 Start at the bottom. Even though the executive team is included, beginners should stand up **Tier 0 and Tier 1 first** and live with them before building the President and the VPs. The orchestration layer only pays off once the foundation underneath it is trustworthy.
 
